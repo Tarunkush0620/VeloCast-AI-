@@ -1,0 +1,101 @@
+{
+  "models": [
+    {
+      "name": "Linear Regression",
+      "slug": "linear_regression",
+      "mae": 59.98,
+      "rmse": 83.51,
+      "r2": 0.78,
+      "file": "models/linear_regression.joblib",
+      "is_best": false
+    },
+    {
+      "name": "Decision Tree",
+      "slug": "decision_tree",
+      "mae": 30.65,
+      "rmse": 51.6,
+      "r2": 0.916,
+      "file": "models/decision_tree.joblib",
+      "is_best": false
+    },
+    {
+      "name": "Random Forest",
+      "slug": "random_forest",
+      "mae": 24.33,
+      "rmse": 40.26,
+      "r2": 0.949,
+      "file": "models/random_forest.joblib",
+      "is_best": false
+    },
+    {
+      "name": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "mae": 23.85,
+      "rmse": 38.57,
+      "r2": 0.953,
+      "file": "models/gradient_boosting.joblib",
+      "is_best": false
+    },
+    {
+      "name": "XGBoost",
+      "slug": "xgboost",
+      "mae": 22.48,
+      "rmse": 37.35,
+      "r2": 0.956,
+      "file": "models/xgboost.joblib",
+      "is_best": true
+    }
+  ],
+  "best_model": "XGBoost",
+  "best_model_slug": "xgboost",
+  "metrics_summary": {
+    "total_samples": 17379,
+    "train_samples": 13903,
+    "test_samples": 3476,
+    "overall_avg": 189,
+    "peak_record": 977,
+    "hourly_avg": [
+      53.9,
+      33.4,
+      22.9,
+      11.7,
+      6.4,
+      19.9,
+      76.0,
+      212.1,
+      359.0,
+      219.3,
+      173.7,
+      208.1,
+      253.3,
+      253.7,
+      240.9,
+      251.2,
+      312.0,
+      461.5,
+      425.5,
+      311.5,
+      226.0,
+      172.3,
+      131.3,
+      87.8
+    ]
+  },
+  "feature_names": [
+    "yr",
+    "hr",
+    "temp_c",
+    "hum_pct",
+    "wind_kph",
+    "atemp_c",
+    "weathersit",
+    "season",
+    "workingday",
+    "holiday",
+    "weekday",
+    "mnth",
+    "hr_sin",
+    "hr_cos",
+    "is_rush"
+  ]
+}
