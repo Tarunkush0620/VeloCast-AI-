@@ -44,9 +44,14 @@ def prepare_data(csv_path):
     return X, y, df
 
 def train_and_evaluate():
-    data_path = os.path.join('Datasets', 'bike+sharing+dataset', 'hour.csv')
-    if not os.path.exists(data_path):
-        raise FileNotFoundError(f"Dataset not found at {data_path}")
+    candidate_paths = [
+        os.path.join('Datasets', 'bike-sharing-uci', 'hour.csv'),
+        os.path.join('datasets', 'bike-sharing-uci', 'hour.csv'),
+        os.path.join('Datasets', 'bike+sharing+dataset', 'hour.csv')
+    ]
+    data_path = next((p for p in candidate_paths if os.path.exists(p)), None)
+    if not data_path:
+        raise FileNotFoundError(f"Dataset not found in candidate locations: {candidate_paths}")
 
     X, y, df = prepare_data(data_path)
 

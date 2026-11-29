@@ -45,8 +45,8 @@
 ```text
 VeloCast AI/
 ├── Datasets/
-│   ├── bike+sharing+dataset/      # UCI 17,379-hour historical dataset
-│   └── bike-sharing-demand/       # Kaggle competition train/test split
+│   ├── bike-sharing-uci/          # UCI 17,379-hour historical dataset
+│   └── bike-sharing-kaggle/       # Kaggle competition train/test split
 ├── models/
 │   ├── metadata.json              # Trained model metrics & dataset stats
 │   ├── xgboost.joblib             # Champion model artifact
