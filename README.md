@@ -44,6 +44,8 @@
 
 ```text
 VeloCast AI/
+├── api/
+│   └── index.py                   # Vercel Serverless Function entry point
 ├── Datasets/
 │   ├── bike-sharing-uci/          # UCI 17,379-hour historical dataset
 │   └── bike-sharing-kaggle/       # Kaggle competition train/test split
@@ -57,6 +59,7 @@ VeloCast AI/
 ├── index.html                     # Responsive single-page web app
 ├── server.py                      # Flask API backend & static file server
 ├── train.py                       # ML model training & evaluation pipeline
+├── vercel.json                    # Vercel deployment & API rewrite configuration
 ├── requirements.txt               # Python package dependencies
 └── README.md                      # Project documentation
 ```
@@ -86,6 +89,17 @@ python train.py
 python server.py
 ```
 Open **[http://localhost:8000](http://localhost:8000)** in your browser.
+
+---
+
+## ⚡ Deploy to Vercel
+
+The repository is pre-configured with `vercel.json` and `api/index.py` for direct deployment on Vercel:
+
+1. Push your code to GitHub: `https://github.com/Tarunkush0620/VeloCast-AI-.git`
+2. Go to **[vercel.com/new](https://vercel.com/new)** and import your GitHub repository.
+3. Keep default settings (Framework Preset: **Other**, Root Directory: `./`).
+4. Click **Deploy**. Vercel will automatically serve `index.html` on the Edge Network and route `/api/*` to the Python serverless function!
 
 ---
 
